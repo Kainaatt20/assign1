@@ -1,0 +1,37 @@
+body {
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            margin: 0;
+            padding: 2rem 1rem;
+            color: white;
+        }
+        hr {
+            width: 50%;
+            margin: 1rem auto;
+        }
+        .intro {
+            font-family: 'Poppins', Arial, Helvetica, sans-serif;
+            font-size: 1.05rem;
+            max-width: 700px;
+            margin: 1.5rem auto;
+            line-height: 1.6;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.95);
+        }
+        .intro em 
+        { font-style: italic; color: rgba(255, 255, 255, 1); }
+
+        .intro strong
+         { font-weight: 600; color: #ffe066; }
+         
+         .hobby {
+            font-family: 'Poppins', Arial, Helvetica, sans-serif;
+            font-size: 1.05rem;
+            max-width: 700px;
+            margin: 1.5rem auto;
+            line-height: 1.6;
+            text-align: center;
+             color: rgba(255, 255, 255, 0.95);
+         }
